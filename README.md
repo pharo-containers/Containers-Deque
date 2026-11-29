@@ -1,8 +1,10 @@
 # Containers-Deque
-A High-performance, Circular Array based Deque (Double-Ended Queue) implementation providing efficient operations at both ends with dynamic capacity and proper error handling.
 
-![Pharo Version](https://img.shields.io/badge/Pharo-10+-blue)
+[![CI](https://github.com/pharo-containers/Containers-Deque/actions/workflows/CI.yml/badge.svg)](https://github.com/pharo-containers/Containers-Deque/actions/workflows/CI.yml)
+![Pharo](https://img.shields.io/badge/Pharo-13%20%7C%2014%20%7C%2015-blue)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+A High-performance, Circular Array based Deque (Double-Ended Queue) implementation providing efficient operations at both ends with dynamic capacity and proper error handling.
 
 ## What is a Deque?
 
@@ -22,7 +24,7 @@ The following script installs Containers-Deque in Pharo.
 ```smalltalk
 Metacello new
   baseline: 'ContainersDeque';
-  repository: 'github://pharo-containers/Containers-Deque/src';
+  repository: 'github://pharo-containers/Containers-Deque:v1.0.0/';
   load.
 ```
 
@@ -33,7 +35,7 @@ Add the following code to your Metacello baseline or configuration
 ```smalltalk
 spec 
    baseline: 'ContainersDeque' 
-   with: [ spec repository: 'github://pharo-containers/Containers-Deque/src' ].
+   with: [ spec repository: 'github://pharo-containers/Containers-Deque:v1.0.0/' ].
 ```
 
 ## Quick Start
